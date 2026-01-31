@@ -1,0 +1,4 @@
+print('ok')
+import pandas as pd
+a=pd.read_csv(r"D:\Data analytics diploma\PYthon Sessions\Ses(7)\Branches (1).xlsx")
+a
